@@ -53,7 +53,7 @@ TAGLINE = "Suis tes séries et animés, épisode par épisode. Bientôt sur iOS 
 LEGAL = tomllib.loads((ROOT / ".socle" / "projet.toml").read_text(encoding="utf-8"))["legal"]
 # Date de version des CGU et de la politique (les six textes) : la meme que
 # LegalDocuments.version dans l'app. La changer redemande l'accord des comptes.
-VERSION = datetime.date.fromisoformat("2026-12-01")
+VERSION = datetime.date.fromisoformat("2026-11-30")
 MONTHS = {
     "fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
            "septembre", "octobre", "novembre", "décembre"),
