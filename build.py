@@ -1,8 +1,11 @@
 """Genere les pages de tvtimi.fr depuis src/*.md (titres, paragraphes,
-listes, liens), plus l'accueil et la page 404. Sans dependance : python3 build.py.
+listes, tableaux, liens), plus l'accueil et la page 404. Sans dependance : python3 build.py.
 
 Les marqueurs {editeur}, {hebergeur} et {contact} des sources sont remplaces par
-les valeurs de la table [legal] de .socle/projet.toml (une seule source)."""
+les valeurs de la table [legal] de .socle/projet.toml (une seule source).
+Le marqueur {version} des CGU et de la politique devient la date VERSION, ecrite
+dans la langue de la page et dans un <time datetime="AAAA-MM-JJ">."""
+import datetime
 import html
 import pathlib
 import re
@@ -48,6 +51,25 @@ LABELS = {
 }
 TAGLINE = "Suis tes séries et animés, épisode par épisode. Bientôt sur iOS et Android."
 LEGAL = tomllib.loads((ROOT / ".socle" / "projet.toml").read_text(encoding="utf-8"))["legal"]
+# Date de version des CGU et de la politique (les six textes) : la meme que
+# LegalDocuments.version dans l'app. La changer redemande l'accord des comptes.
+VERSION = datetime.date.fromisoformat("2026-11-30")
+MONTHS = {
+    "fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+           "septembre", "octobre", "novembre", "décembre"),
+    "en": ("January", "February", "March", "April", "May", "June", "July", "August",
+           "September", "October", "November", "December"),
+    "es": ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre"),
+}
+
+
+def version(lang: str) -> str:
+    day, month = VERSION.day, MONTHS[lang][VERSION.month - 1]
+    text = {"fr": f"{'1er' if day == 1 else day} {month} {VERSION.year}",
+            "en": f"{month} {day}, {VERSION.year}",
+            "es": f"{day} de {month} de {VERSION.year}"}[lang]
+    return f'<time datetime="{VERSION.isoformat()}">{text}</time>'
 
 
 def inline(text: str) -> str:
@@ -59,8 +81,29 @@ def inline(text: str) -> str:
     return out.replace(contact, f'<a href="mailto:{contact}">{contact}</a>')
 
 
+def cells(line: str) -> list[str]:
+    return [cell.strip() for cell in line.strip().strip("|").split("|")]
+
+
+def table(lines: list[str], label: str) -> str:
+    """Tableau Markdown : en-tete, ligne de tirets, puis une ligne par entree ; la
+    premiere colonne nomme la ligne. Il defile seul sur un ecran etroit (region
+    nommee par la section, atteignable au clavier)."""
+    head, rows = cells(lines[0]), [cells(l) for l in lines[2:]]
+    if len(lines) < 3 or not re.fullmatch(r"\|(\s*:?-+:?\s*\|)+", lines[1].strip()):
+        raise ValueError(f"tableau mal forme : {lines[0]}")
+    if any(len(row) != len(head) for row in rows):
+        raise ValueError(f"tableau : chaque ligne a {len(head)} cellules : {lines[0]}")
+    th = "".join(f'<th scope="col">{inline(c)}</th>' for c in head)
+    body = "".join(f'<tr><th scope="row">{inline(row[0])}</th>'
+                   + "".join(f"<td>{inline(c)}</td>" for c in row[1:]) + "</tr>"
+                   for row in rows)
+    return (f'<div class="tableau" role="region" aria-label="{html.escape(label)}" tabindex="0">'
+            f"<table><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>")
+
+
 def to_html(markdown: str) -> tuple[str, str]:
-    title, parts, items = "", [], []
+    title, section, parts, items = "", "", [], []
 
     def flush():
         if items:
@@ -70,12 +113,15 @@ def to_html(markdown: str) -> tuple[str, str]:
     for block in markdown.strip().split("\n\n"):
         lines = block.strip().splitlines()
         if lines[0].startswith("# "):
-            flush(); title = lines[0][2:].strip()
+            flush(); title = section = lines[0][2:].strip()
             parts.append(f"<h1>{html.escape(title)}</h1>")
         elif lines[0].startswith("## "):
-            flush(); parts.append(f"<h2>{inline(lines[0][3:].strip())}</h2>")
+            flush(); section = lines[0][3:].strip()
+            parts.append(f"<h2>{inline(section)}</h2>")
         elif all(l.startswith("- ") for l in lines):
             items.extend(inline(l[2:]) for l in lines); flush()
+        elif all(l.startswith("|") for l in lines):
+            flush(); parts.append(table(lines, section))
         else:
             flush(); parts.append(f"<p>{inline(' '.join(lines))}</p>")
     flush()
@@ -147,5 +193,6 @@ for kind, langs in PAGES.items():
     for lang, (path, label) in langs.items():
         source = (ROOT / "src" / f"{kind}-{lang}.md").read_text(encoding="utf-8")
         _, body = to_html(substitute(source))
+        body = body.replace("{version}", version(lang))
         write(path.lstrip("/") + "/index.html",
               document(lang, f"{label} · TvTimi", body, switch(lang, kind)))

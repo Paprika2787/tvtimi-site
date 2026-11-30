@@ -18,9 +18,14 @@ Write to {contact} from the email address of your account. To check that the req
 - Your tracking: the shows in your library and their status, the episodes marked as watched, your ratings per episode and per show.
 - Your agreement to the terms: the version of the terms of use and of the privacy policy that you accepted, with the date.
 - The technical logs linked to your account.
+- Your sign-in sessions (IP address and device type) and the usage counters linked to your account.
 
 ## When
 
-As soon as your account is deleted, from the app or by us after your confirmation, your account, tracking and agreement data are erased immediately and permanently. Technical logs, which contain neither your email nor your password, are erased automatically after 90 days.
+As soon as your account is deleted, from the app or by us after your confirmation, your account, tracking and agreement data are erased immediately from the database; a copy in a backup disappears within 30 days. The technical logs, your sign-in sessions and the usage counters linked to your account go with it.
+
+Two traces stay for a while with our providers: Supabase's log of sign-ins, for 28 days at most, and the emails Resend sent you, for 30 days.
+
+On your phone, the app also erases the copy of your account. Your display preferences remain, as do the posters already shown and the last export of your data if you made one, which the system may empty; deleting the app erases them.
 
 To learn more: [privacy policy](/en/privacy).

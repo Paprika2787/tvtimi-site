@@ -1,12 +1,12 @@
 # TvTimi terms of use
 
-Version of October 5, 2026.
+Version of {version}. If the translations differ, the [French version](/cgu) prevails.
 
 ## The service
 
 TvTimi is a free mobile app to keep the list of the TV series and anime you watch, mark the episodes you have seen and rate them. TvTimi does not stream any video.
 
-The app is published on a non-professional basis under the name TvTimi. Contact: contact@tvtimi.fr.
+The app is published on a non-professional basis, under the name TvTimi, by P.Dev. Contact: contact@tvtimi.fr.
 
 By creating an account, you accept these terms and the privacy policy.
 
@@ -16,7 +16,7 @@ You must be 15 or older to create an account.
 
 Use an email address you actually use: it serves to confirm your account and to choose a new password. Your password is personal. If you think someone else knows it, change it from the sign-in screen.
 
-You can delete your account at any time from Profile, Delete my account. All your data is then erased.
+You can delete your account at any time from Profile, Delete my account. Your data is then erased, within the time limits given in the [privacy policy](/en/privacy).
 
 ## What you agree not to do
 
@@ -46,12 +46,8 @@ If these terms change, their version and date change at the top of this page. Fo
 
 ## Governing law
 
-These terms are governed by French law. In case of dispute, first write to contact@tvtimi.fr to look for an amicable solution. You can also use a consumer mediator free of charge.
+These terms are governed by French law. In case of dispute, first write to contact@tvtimi.fr to look for an amicable solution. Failing agreement, the dispute falls under the competent courts.
 
 ## Legal notice
 
-Publisher: TvTimi, published on a non-professional basis. Contact: contact@tvtimi.fr.
-
-Hosting of these pages: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.
-
-Hosting of the app's data: Supabase, Dublin data center (Ireland).
+The publisher, the hosts and the contact are given in the [legal notice](/en/legal-notice).

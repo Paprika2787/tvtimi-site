@@ -18,8 +18,9 @@ Process : skill `carte` du socle
 ## Règles du projet
 
 - Pages générées : `.claude/rules/pages-generees.md`.
-- Texte légal changé (CGU ou confidentialité) : date de version en tête des six textes et `LegalDocuments.version`
-  dans l'app TvTimi (dépôt privé), relus par le propriétaire du projet avant toute mise en ligne.
+- Texte légal changé (CGU ou confidentialité) : date de version des six textes (`VERSION` de `build.py`) et
+  `LegalDocuments.version` dans l'app TvTimi (dépôt privé), relus par le propriétaire du projet avant toute mise
+  en ligne ; le site en ligne et vérifié avant l'app.
 - Éditeur, hébergeur et contact : table `[legal]` du profil ; les sources les citent par `{editeur}`,
   `{hebergeur}` (hébergeur du site seul) et `{contact}`, sauf les CGU et la politique (versionnées, valeurs
   écrites à la main) ; détail dans la règle des pages générées.

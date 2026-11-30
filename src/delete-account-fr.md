@@ -18,9 +18,14 @@ Tu peux supprimer ton compte TvTimi et toutes tes données, depuis l'application
 - Ton suivi : les œuvres de ta bibliothèque et leur statut, les épisodes marqués comme vus, tes notes par épisode et par œuvre.
 - Ton accord aux conditions : la version des conditions d'utilisation et de la politique de confidentialité que tu as acceptée, avec la date.
 - Les journaux techniques liés à ton compte.
+- Tes sessions de connexion (adresse IP et type d'appareil) et les compteurs d'utilisation liés à ton compte.
 
 ## Quand
 
-Dès que ton compte est supprimé, depuis l'application ou par nous après ta confirmation, tes données de compte, de suivi et d'accord sont effacées immédiatement et définitivement. Les journaux techniques, qui ne contiennent ni ton e-mail ni ton mot de passe, sont effacés automatiquement au bout de 90 jours.
+Dès que ton compte est supprimé, depuis l'application ou par nous après ta confirmation, tes données de compte, de suivi et d'accord sont effacées immédiatement de la base ; une copie dans une sauvegarde disparaît sous 30 jours. Les journaux techniques, tes sessions de connexion et les compteurs d'utilisation liés à ton compte partent avec lui.
+
+Deux traces restent un temps chez nos prestataires : le journal des connexions de Supabase, au plus 28 jours, et les e-mails que Resend t'a envoyés, 30 jours.
+
+Sur ton téléphone, l'application efface aussi la copie de ton compte. Restent tes préférences d'affichage, les affiches déjà affichées et, si tu en as fait un, le dernier export de tes données, que le système peut vider ; supprimer l'application les efface.
 
 Pour en savoir plus : [politique de confidentialité](/confidentialite).
