@@ -1,12 +1,12 @@
 # Condiciones de uso de TvTimi
 
-Versión del 5 de octubre de 2026.
+Versión del {version}. Si las traducciones difieren, prevalece la [versión francesa](/cgu).
 
 ## El servicio
 
 TvTimi es una aplicación móvil gratuita para guardar la lista de las series y los animes que ves, marcar los episodios vistos y valorarlos. TvTimi no emite ningún vídeo.
 
-La aplicación se edita a título no profesional con el nombre TvTimi. Contacto: contact@tvtimi.fr.
+La aplicación se edita a título no profesional, con el nombre TvTimi, por P.Dev. Contacto: contact@tvtimi.fr.
 
 Al crear una cuenta, aceptas estas condiciones y la política de privacidad.
 
@@ -16,7 +16,7 @@ Debes tener 15 años o más para crear una cuenta.
 
 Indica una dirección de correo que uses: sirve para confirmar tu cuenta y para elegir una nueva contraseña. Tu contraseña es personal. Si crees que otra persona la conoce, cámbiala desde la pantalla de inicio de sesión.
 
-Puedes eliminar tu cuenta en cualquier momento desde Perfil, Eliminar mi cuenta. Todos tus datos se borran entonces.
+Puedes eliminar tu cuenta en cualquier momento desde Perfil, Eliminar mi cuenta. Tus datos se borran entonces, en los plazos indicados en la [política de privacidad](/es/privacidad).
 
 ## Lo que te comprometes a no hacer
 
@@ -46,12 +46,8 @@ Si estas condiciones cambian, su versión y su fecha cambian en la parte superio
 
 ## Ley aplicable
 
-Estas condiciones se rigen por el derecho francés. En caso de litigio, escribe primero a contact@tvtimi.fr para buscar una solución amistosa. También puedes recurrir gratuitamente a un mediador de consumo.
+Estas condiciones se rigen por el derecho francés. En caso de litigio, escribe primero a contact@tvtimi.fr para buscar una solución amistosa. A falta de acuerdo, el litigio corresponde a los tribunales competentes.
 
 ## Aviso legal
 
-Editor: TvTimi, editado a título no profesional. Contacto: contact@tvtimi.fr.
-
-Alojamiento de estas páginas: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos.
-
-Alojamiento de los datos de la aplicación: Supabase, centro de datos de Dublín (Irlanda).
+El editor, los alojamientos y el contacto figuran en el [aviso legal](/es/aviso-legal).

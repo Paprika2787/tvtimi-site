@@ -1,12 +1,12 @@
 # Conditions d'utilisation de TvTimi
 
-Version du 5 octobre 2026.
+Version du {version}.
 
 ## Le service
 
 TvTimi est une application mobile gratuite pour garder la liste des séries et des animés que tu regardes, marquer les épisodes vus et les noter. TvTimi ne diffuse aucune vidéo.
 
-L'application est éditée à titre non professionnel sous le nom TvTimi. Contact : contact@tvtimi.fr.
+L'application est éditée à titre non professionnel, sous le nom TvTimi, par P.Dev. Contact : contact@tvtimi.fr.
 
 En créant un compte, tu acceptes ces conditions et la politique de confidentialité.
 
@@ -16,7 +16,7 @@ Tu dois avoir 15 ans ou plus pour créer un compte.
 
 Indique une adresse e-mail que tu utilises : elle sert à confirmer ton compte et à choisir un nouveau mot de passe. Ton mot de passe est personnel. Si tu penses qu'une autre personne le connaît, change-le depuis l'écran de connexion.
 
-Tu peux supprimer ton compte à tout moment depuis Profil, Supprimer mon compte. Toutes tes données sont alors effacées.
+Tu peux supprimer ton compte à tout moment depuis Profil, Supprimer mon compte. Tes données sont alors effacées, dans les délais donnés par la [politique de confidentialité](/confidentialite).
 
 ## Ce que tu t'engages à ne pas faire
 
@@ -46,12 +46,8 @@ Si ces conditions changent, leur version et leur date changent en haut de cette 
 
 ## Droit applicable
 
-Ces conditions sont soumises au droit français. En cas de litige, écris d'abord à contact@tvtimi.fr pour chercher une solution amiable. Tu peux aussi recourir gratuitement à un médiateur de la consommation.
+Ces conditions sont soumises au droit français. En cas de litige, écris d'abord à contact@tvtimi.fr pour chercher une solution amiable. À défaut d'accord, le litige relève des tribunaux compétents.
 
 ## Mentions légales
 
-Éditeur : TvTimi, édité à titre non professionnel. Contact : contact@tvtimi.fr.
-
-Hébergement de ces pages : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
-
-Hébergement des données de l'application : Supabase, centre de données de Dublin (Irlande).
+L'éditeur, les hébergeurs et le contact sont indiqués dans les [mentions légales](/mentions-legales).
